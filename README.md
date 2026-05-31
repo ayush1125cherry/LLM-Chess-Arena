@@ -75,7 +75,7 @@ During the development of this project, I gained hands-on experience with:
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/ai-chess-master.git
+https://github.com/your-username/ai-chess-master.git
 ```
 
 
@@ -83,7 +83,7 @@ git clone https://github.com/your-username/ai-chess-master.git
 2. Open the project
 
 ```bash
-[Open chess2.html in your browser](https://vocal-medovik-51dfd3.netlify.app/)
+https://vocal-medovik-51dfd3.netlify.app/
 ```
 
 
