@@ -75,7 +75,7 @@ During the development of this project, I gained hands-on experience with:
 1. Clone the repository
 
 ```bash
-https://github.com/your-username/ai-chess-master.git
+https://github.com/ayush1125cherry/LLM-Chess-Arena.git
 ```
 
 
